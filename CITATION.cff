@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code in your research, please cite the accompanying manuscript."
+type: software
+title: "Reproduction code for Multilayer Analysis of the Global Trade Network"
+authors:
+  - family-names: Li
+    given-names: Chenyang
+repository-code: "https://github.com/lichenyang430602-a11y/multilayer-global-trade-network-v202601"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "Multilayer Analysis of the Global Trade Network"
+  year: 2026
+  notes: "Revised manuscript"
+  authors:
+    - family-names: Li
+      given-names: Chenyang
+    - family-names: Brogi
+      given-names: Leonardo
+    - family-names: Civilini
+      given-names: Andrea
+    - family-names: Mazzarisi
+      given-names: Piero
+    - family-names: Perra
+      given-names: Nicola
+    - family-names: Latora
+      given-names: Vito

@@ -1,0 +1,67 @@
+"""Taxonomy labels preserved from uploaded product_community_96(2).py."""
+
+HS_SECTION_MAP = {
+    "I":   range(1, 6),    "II":   range(6, 15),   "III":  range(15, 16),
+    "IV":  range(16, 25),  "V":    range(25, 28),  "VI":   range(28, 39),
+    "VII": range(39, 41),  "VIII": range(41, 44),  "IX":   range(44, 47),
+    "X":   range(47, 50),  "XI":   range(50, 64),  "XII":  range(64, 68),
+    "XIII":range(68, 71),  "XIV":  range(71, 72),  "XV":   list(range(72, 77)) + list(range(78, 84)),
+    "XVI": range(84, 86),  "XVII": range(86, 90),  "XVIII":range(90, 93),
+    "XIX": range(93, 94),  "XX":   range(94, 97),  "XXI":  range(97, 98),
+}
+
+HS_SECTION_LABELS = {
+    "I":   "Animals & animal goods",       "II":   "Vegetable products",
+    "III": "Fats, oils & waxes",           "IV":   "Food, drink & tobacco",
+    "V":   "Mineral products",             "VI":   "Chemicals",
+    "VII": "Plastics & rubber",            "VIII": "Leather & travel goods",
+    "IX":  "Wood & cork goods",            "X":    "Pulp, paper & print",
+    "XI":  "Textiles",                     "XII":  "Footwear & headgear",
+    "XIII":"Stone, ceramic & glass",       "XIV":  "Jewels & precious metals",
+    "XV":  "Base metals",                  "XVI":  "Machinery & electrical",
+    "XVII":"Transport equipment",          "XVIII":"Precision & medical instruments",
+    "XIX": "Arms & ammunition",            "XX":   "Miscellaneous manufactures",
+    "XXI": "Art & antiques",
+}
+
+HS_CHAPTER_LABELS = {
+    "01":"Live animals", "02":"Meat & edible offal", "03":"Fish & seafood",
+    "04":"Dairy, eggs, honey", "05":"Other animal products",
+    "06":"Live trees & plants", "07":"Edible vegetables", "08":"Edible fruits & nuts",
+    "09":"Coffee, tea, spices", "10":"Cereals", "11":"Milling products",
+    "12":"Oilseeds & oleaginous fruits", "13":"Lac, gums, resins", "14":"Vegetable plaiting materials",
+    "15":"Fats & oils",
+    "16":"Meat & seafood preparations", "17":"Sugars & confectionery", "18":"Cocoa & cocoa preparations",
+    "19":"Cereals, flour, milk preparations", "20":"Vegetable & fruit preparations",
+    "21":"Miscellaneous edible preparations", "22":"Beverages & spirits", "23":"Animal feed",
+    "24":"Tobacco",
+    "25":"Salt, sulphur, earths, stone", "26":"Ores, slag, ash", "27":"Mineral fuels & oils",
+    "28":"Inorganic chemicals", "29":"Organic chemicals", "30":"Pharmaceutical products",
+    "31":"Fertilizers", "32":"Tanning, dyeing, paints", "33":"Essential oils & cosmetics",
+    "34":"Soaps & waxes", "35":"Albuminoids, starches, glues", "36":"Explosives, pyrotechnics",
+    "37":"Photographic & cinematographic", "38":"Miscellaneous chemicals",
+    "39":"Plastics", "40":"Rubber",
+    "41":"Raw hides & leather", "42":"Leather articles", "43":"Furskins",
+    "44":"Wood & wood articles", "45":"Cork", "46":"Straw, esparto basketware",
+    "47":"Pulp of wood", "48":"Paper & paperboard", "49":"Printed books & newspapers",
+    "50":"Silk", "51":"Wool & animal hair", "52":"Cotton", "53":"Other vegetable fibres",
+    "54":"Man-made filaments", "55":"Man-made staple fibres", "56":"Wadding, felt, nonwovens",
+    "57":"Carpets & floor coverings", "58":"Special woven fabrics",
+    "59":"Coated, impregnated textiles", "60":"Knitted fabrics",
+    "61":"Knitted apparel", "62":"Non-knitted apparel", "63":"Other textile articles",
+    "64":"Footwear", "65":"Headgear", "66":"Umbrellas & walking sticks",
+    "67":"Feathers, artificial flowers",
+    "68":"Stone, plaster, cement articles", "69":"Ceramic products", "70":"Glass & glassware",
+    "71":"Pearls, precious stones, metals",
+    "72":"Iron & steel", "73":"Iron & steel articles", "74":"Copper",
+    "75":"Nickel", "76":"Aluminium", "78":"Lead", "79":"Zinc", "80":"Tin",
+    "81":"Other base metals", "82":"Tools & cutlery", "83":"Miscellaneous base metal articles",
+    "84":"Machinery & mechanical appliances", "85":"Electrical machinery",
+    "86":"Railway equipment", "87":"Vehicles", "88":"Aircraft & spacecraft", "89":"Ships & boats",
+    "90":"Optical & medical instruments", "91":"Clocks & watches", "92":"Musical instruments",
+    "93":"Arms & ammunition",
+    "94":"Furniture, lighting", "95":"Toys, games, sports", "96":"Miscellaneous manufactures",
+    "97":"Art & antiques",
+}
+
+CHAPTER_TO_SECTION = {f"{c:02d}": s for s, chapters in HS_SECTION_MAP.items() for c in chapters}

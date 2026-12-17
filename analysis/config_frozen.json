@@ -1,0 +1,42 @@
+{
+  "data_path": "data/V202601/baci_1995_2024.parquet",
+  "out_dir": "outputs/V202601",
+  "economy_codes": "metadata/economies_observed.csv",
+  "product_codes": "metadata/products_observed.csv",
+  "country_metadata": "metadata/display.csv",
+  "start_year": 1995,
+  "end_year": 2024,
+  "expected_counts": [
+    234,
+    5018,
+    96,
+    21
+  ],
+  "self_trade": "keep",
+  "seed": 0,
+  "snapshot_year": 2010,
+  "example_products": [
+    "293379",
+    "190219"
+  ],
+  "spectral_n_init": 10,
+  "official_spectral_n_init": 20,
+  "k_chapter": 96,
+  "k_section": 21,
+  "leiden_knn": 30,
+  "leiden_resolutions": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    3.0,
+    5.0,
+    10.0
+  ],
+  "random_ari_trials": 100,
+  "n_permutations": 1000,
+  "damping": 0.85,
+  "pagerank_tol": 1e-12,
+  "pagerank_max_iter": 10000,
+  "fitness_iterations": 1000
+}
